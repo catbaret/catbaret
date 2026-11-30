@@ -1,6 +1,13 @@
+<img src="https://komarev.com/ghpvc/?username=catbaret&style=plastic&color=000000&base=6581&label= _ꔫ_ " /> <br>
+<a href="https://cabaretnurse.atabook.org"> sign my ata </a> <br>
+in the process of rethemeing and redoing my layout, old one with inf under.
+
+<details>
+  <summary>　old hi <br>
+  </a>
+</p>
+</summary>
 <p align="center">
-       this is a wip, ok? ok. <br>
-       rethemeing this at somepoint.
 </a>
 <div align="center">
 
@@ -9,7 +16,7 @@
 <td width="50%" align="center" valign="middle">
     <img src="https://64.media.tumblr.com/eea0dda4f9015e75b2640ef05d815ae1/1a03627f8a62a116-56/s250x400/22d6033c215fec70212b03507029b73901d450f4.pnj" align="center" width="265" height="100%"> <br>
     <br>
-       <img src="https://komarev.com/ghpvc/?username=catbaret&style=plastic&color=000000&base=6581&label= _ꔫ_ " /> <br>
+       
 <img src="https://i.ibb.co/9mw3KdT2/000000000000000000000fyopng.png" align="center" width="235" height="90%"> <br>
 ♪　<a href="https://cabaretnurse.atabook.org"> sign my ata </a> <br>
     <br>
@@ -53,3 +60,4 @@ wip wip wip wip wip wip wip wip <br>
 </p>
 </summary>
 <img src="https://i.ibb.co/SwwxQBfm/000choco4.png" align="center" width="299" height="90%""> <img src="https://i.ibb.co/0jrMx0xK/000choco3.png" align="center" width="299" height="90%""> <br> </details>
+</details>
