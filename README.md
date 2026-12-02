@@ -9,7 +9,8 @@
   <img src="https://komarev.com/ghpvc/?username=catbaret&style=plastic&color=ff66ab&base=6581&label= _⛧_ " /> <br>
 <img src="https://i.ibb.co/BKLVYGKs/000000000000000000000000varre2.png" align="center" width="265" height="150%"> <br>
 <br>
-  txt txt txt <br>
+  <span style='font-family:"Georgia";'><span style='color:#11095B;'>K</span><span style='color:#1E1A66;'>i</span><span style='color:#2C2B72;'>t</span><span style='color:#3A3C7E;'>t</span><span style='color:#474D89;'>y</span> <span style='color:#636FA1;'>o</span><span style='color:#7080AD;'>r</span> <span style='color:#8CA2C4;'>V</span><span style='color:#9AB3D0;'>a</span><span style='color:#A7C4DB;'>r</span><span style='color:#B5D5E7;'>r</span><span style='color:#C3E6F3;'>é</span></span> <br>
+  <span style='font-family:"Georgia";'><span style='color:#11095B;'>1</span><span style='color:#1D1865;'>9</span><span style='color:#2A2870;'> </span><span style='color:#37387B;'> </span><span style='color:#444886;'>H</span><span style='color:#515891;'>e</span><span style='color:#5D689C;'>/</span><span style='color:#6A78A7;'>S</span><span style='color:#7788B2;'>h</span><span style='color:#8498BD;'>e</span><span style='color:#91A8C8;'> </span><span style='color:#9DB8D3;'> </span><span style='color:#AAC8DE;'>W</span><span style='color:#B7D8E9;'>2</span><span style='color:#C4E8F4;'>I</span></span> <br>
 <a href="https://cabaretnurse.atabook.org">新book</a>  <a href="https://colormytree.me/2026/01KB8T682WBEBMDPP9QZJHB7X4">🎄</a>  links tba <br>
  <details> <summary> <img src="https://64.media.tumblr.com/455aeb84b376848d5299430b0d1f7a47/32266631f4fa14d4-19/s250x400/870585c745869c149fd74b63235ecdee529807a3.gifv" align="center" width="75" height="70%"><br>
   </a>
