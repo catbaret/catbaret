@@ -6,7 +6,7 @@
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312jtoobapz4qgguspqhr6lxf6pa&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=ff66ab&bar_color_cover=false"> <br>
   <img src="https://i.ibb.co/jZsN88JM/000000000000000000000000varre1.png" align="left" width="235" height="100%">
 <img src="https://i.ibb.co/FLzD1931/000000000000000000000000varre3.png" align="center" width="265" height="150%"> <br>
-  <img src="https://komarev.com/ghpvc/?username=catbaret&style=plastic&color=ff66ab&base=6581&label= _⛧_ " /> <br>
+  <img src="https://komarev.com/ghpvc/?username=catbaret&style=plastic&color=ff66ab&base=6581&label= _SAINT_ABOVE_ " /> <br>
 <img src="https://i.ibb.co/BKLVYGKs/000000000000000000000000varre2.png" align="center" width="265" height="150%"> <br>
 <br>
   <span style='font-family:"Georgia";'><span style='color:#11095B;'>K</span><span style='color:#1E1A66;'>i</span><span style='color:#2C2B72;'>t</span><span style='color:#3A3C7E;'>t</span><span style='color:#474D89;'>y</span> <span style='color:#636FA1;'>o</span><span style='color:#7080AD;'>r</span> <span style='color:#8CA2C4;'>V</span><span style='color:#9AB3D0;'>a</span><span style='color:#A7C4DB;'>r</span><span style='color:#B5D5E7;'>r</span><span style='color:#C3E6F3;'>é</span></span> <br>
@@ -16,5 +16,5 @@
   </a>
 </p>
 </summary>
-<a href="https://github.com/kidbelos">lexi</a>  <a href="https://github.com/BARTSlMPSON">bean</a>  <a href="https://github.com/nataliescatorccio">nat</a>  <br>　<a href="https://github.com/yaoikat">adam</a>  <a href="https://github.com/lycanthrobby">noah</a>  <a href="https://github.com/TREVPHILIPS">trev</a> <br> hello. ^⩊^ <br> <img src="https://i.ibb.co/SwwxQBfm/000choco4.png" align="center" width="299" height="90%""> <br> <img src="https://i.ibb.co/0jrMx0xK/000choco3.png" align="center" width="299" height="90%""> <br>  </details> <br>
+<a href="https://github.com/kidbelos">lexi</a>  <a href="https://github.com/BARTSlMPSON">bean</a>  <a href="https://github.com/nataliescatorccio">nat</a>  <br>　<a href="https://github.com/yaoikat">adam</a>  <a href="https://github.com/lycanthrobby">noah</a>  <a href="https://github.com/TREVPHILIPS">trev</a> <br> hello. ^⩊^ <br> thank you <a href="https://github.com/paw-town">@paw-town</a> &&. <a href="https://github.com/entitlement-town">@entitlement-town</a> <br>  </details> <br>
 </td>
