@@ -18,3 +18,4 @@
 </summary>
 <a href="https://github.com/kidbelos">lexi</a>  <a href="https://github.com/BARTSlMPSON">bean</a>  <a href="https://github.com/nataliescatorccio">nat</a>  <br>　<a href="https://github.com/yaoikat">adam</a>  <a href="https://github.com/lycanthrobby">noah</a>  <a href="https://github.com/TREVPHILIPS">trev</a> <br> hello. ^⩊^ <br> thank you <a href="https://github.com/paw-town">@paw-town</a> &&. <a href="https://github.com/entitlement-town">@entitlement-town</a> <br>  </details> <br>
 </td>
+  </table>
