@@ -2,6 +2,7 @@
   <table align="center" cellpadding="0" cellspacing="0">
 <tr>
 <td width="50%" align="center" valign="middle">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Zeyada&size=24&duration=3000&pause=1000&color=FF81C4&center=true&vCenter=true&width=435&lines=In+my+heart%2C+there's+a+bird+and+he+cries+all+day;But+I+keep+him+nice+and+quiet+to+get+me+through." alt="Typing SVG" /></a> <br>
   <img src="https://i.ibb.co/jZsN88JM/000000000000000000000000varre1.png" align="left" width="235" height="100%">
 <img src="https://i.ibb.co/FLzD1931/000000000000000000000000varre3.png" align="center" width="265" height="150%"> <br>
   <img src="https://komarev.com/ghpvc/?username=catbaret&style=plastic&color=ff66ab&base=6581&label= _⛧_ " /> <br>
