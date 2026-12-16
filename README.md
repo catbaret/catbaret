@@ -5,7 +5,7 @@
   <br>
   <img src="https://64.media.tumblr.com/602c0fdd83010697cad99ff332305b3f/7510b22b87ca0fb4-9d/s540x810/0ec69091eba007fa90226cfc905c546e70f73306.pnj" align="centet" width="355" height="365%"> <br>
   <br>
-<sup> <b>k</b>itty <i>or</i> hershey ノ kitkat ✦ <b>20</b>yo </sup> <br>
+<sup> <b>k</b>itty <i>or</i> hershey ノ cosette ✦ <b>20</b>yo </sup> <br>
 <sup> <b>he</b>sheノfae ؛ ugly wip. i'll finish eventually. </sup> <br>
  <details align="center"> <summary> <sup> @'s </sup>
   </a>
