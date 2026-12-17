@@ -14,9 +14,3 @@
   <p align="center">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312jtoobapz4qgguspqhr6lxf6pa&cover_image=true&theme=novatorem&show_offline=false&background_color=ffde82&interchange=false&profanity=false&hide_remaster=false&bar_color=e85d99&bar_color_cover=false">
 </p>
-<p align="center">
-<sup> <a href="https://github.com/kidbelos">@kidbelos</a> is <br> </sup>
-<img width="270" height="168" alt="image" src="https://github.com/user-attachments/assets/8595cda3-6a95-41bf-a565-3ed94d1cb376" /> <br>
-<sup> ponytown's #1 WOKE QUEER and STOLAS YUME!! CONGRATS! </sup> <br>
-<sup> 31 PM[butchEr] coming out as a stolas yume </sup> <br>
-<sup> M[belos] ok well im woke </sup>
