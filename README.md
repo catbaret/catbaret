@@ -13,4 +13,5 @@
 <sup> <a href="https://github.com/kidbelos">lexi</a>  <a href="https://github.com/BARTSlMPSON">bean</a>  <a href="https://github.com/nataliescatorccio">nat</a>  <br>　<a href="https://github.com/yaoikat">adam</a>  <a href="https://github.com/lycanthrobby">noah</a>  <a href="https://github.com/TREVPHILIPS">trev</a> <br> </sup> </details>
   <p align="center">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312jtoobapz4qgguspqhr6lxf6pa&cover_image=true&theme=novatorem&show_offline=false&background_color=ffde82&interchange=false&profanity=false&hide_remaster=false&bar_color=e85d99&bar_color_cover=false">
-</p>
+
+[![Last.fm](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=MOONBIITE)](https://www.last.fm/user/MOONBIITE)
