@@ -31,6 +31,7 @@
   </a>
 </summary>
 <sup> <a href="https://github.com/kidbelos">lexi</a>  <a href="https://github.com/BARTSlMPSON">bean</a>  <a href="https://github.com/nataliescatorccio">nat</a>  <br>　<a href="https://github.com/yaoikat">adam</a>  <a href="https://github.com/lycanthrobby">noah</a>  <a href="https://github.com/TREVPHILIPS">trev</a> <br> </sup> </details>
+      <br>
       <sup> something will go here. </sup> <br>
     </td>
   </p>
