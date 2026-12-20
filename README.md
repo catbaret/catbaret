@@ -24,7 +24,7 @@
       <sup> chronic pain + migraines, reclusive + paranoia. </sup> <br>
       <sup> wip. hi. </sup> <br>
       <br>
-      <details align="center"> <summary> <sup> i ♡ mi friends ( @'s ) </sup>
+      <details align="center"> <summary> <sup> ( @'s ) </sup>
   </a>
 </summary>
 <sup> <a href="https://github.com/kidbelos">lexi</a>  <a href="https://github.com/BARTSlMPSON">bean</a>  <a href="https://github.com/nataliescatorccio">nat</a>  <br>　<a href="https://github.com/yaoikat">adam</a>  <a href="https://github.com/lycanthrobby">noah</a>  <a href="https://github.com/TREVPHILIPS">trev</a> <br> </sup> </details>
