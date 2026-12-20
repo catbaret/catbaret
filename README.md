@@ -12,6 +12,7 @@
     <td width="50%" align="center" valign="middle">
      <sup> 🦄 <b>k</b>itty <i>or</i> <b>h</b>ershey ノ <b>y</b>vette ✦ <b>20</b>yo </sup> <br>
       <sup> <b>he</b>she, apafluid faeboy ... sapphillean. </sup> <br>
+      <sup> mixed ୨୧ afro-eurogreek. </sup> <br>
       <sup> theistic satanist &&. psychology student. </sup> <br>
       <sup> c*h enc if i'm alone, chronically dualtabbed. </sup> <br>
       <sup> wip. hi. </sup> <br>
