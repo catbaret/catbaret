@@ -6,7 +6,7 @@
 <img src="https://komarev.com/ghpvc/?username=catbaret&style=plastic&color=335ba0&base=6581&label= _dark_fountains_ _" /> <br>
   <br>
   <p align="center">
- <sup>  at being remade, haii </sup> <br>
+ <sup>  ata being remade, haii </sup> <br>
     <br>
   <img src=https://i.ibb.co/9mDR62KX/000000000000000000000000000000000000000ghreadmeimgpngartbyrinarulezz.png" align="centet" width="355" height="365%"> <br>
       <sup> art by rinarulezz on tumblr! </sup> <br>
